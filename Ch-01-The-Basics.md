@@ -45,3 +45,85 @@ install.packages(“tidyverse”)
 Once the process is completed, you can load the tidyverse library with the library() function. To load the core tidyverse, type `library(tidyverse)` and press Enter or Return. 
 
 <p align="center"><img src="https://github.com/SerenaYKim/PA515/blob/master/img/ch01/6.png" width="640"></p>
+
+## 1.4 Importing Dataset to _**R**_
+
+We will import (read) a dataset from CDC's Social Vulnerability Index (SVI) to our R system. 
+
+<p align="center"><img src="https://github.com/SerenaYKim/PA515/blob/master/img/ch01/7.png" width="640"></p>
+
+You can download the dataset on [this page](https://www.atsdr.cdc.gov/placeandhealth/svi/data_documentation_download.html). 
+
+Select Year == 2020, Geography == North Carolina, Geography Type == Counties, and File Type == CSV File (table data). 
+
+<p align="center"><img src="https://github.com/SerenaYKim/PA515/blob/master/img/ch01/07.png" width="640"></p>
+
+Select "Chose File" and click "Ok". 
+
+<p align="center"><img src="https://github.com/SerenaYKim/PA515/blob/master/img/ch01/09.png" width="640"></p>
+
+And select "Import" 
+
+<p align="center"><img src="https://github.com/SerenaYKim/PA515/blob/master/img/ch01/10.png" width="640"></p>
+
+And you should see a screen with all variables, observations, and values of the data. 
+
+<p align="center"><img src="https://github.com/SerenaYKim/PA515/blob/master/img/ch01/11.png" width="640"></p>
+
+## 1.5 The proportion of people who don't have health insurance 
+
+The variable `EP_UNINSUR` indicates the estimated proportion of people who don't have health insurance. 
+
+Let's find out the average proportion of people who don't have health insurance for counties in North Carolina. 
+
+```
+average_ep_uninsur <- mean(NorthCarolina_county$EP_UNINSUR)
+```
+
+* `NorthCarolina_county$EP_UNINSUR` selects the "EP_UNINSUR" column from your data frame.
+* `mean()` calculates the average of the selected column and assigns it to the variable `average_ep_uninsur`.
+
+Now just print out the newly created value `average_ep_uninsur`
+
+```
+average_ep_uninsur
+```
+
+Let's find out the highest `EP_UNINSUR` value: 
+
+```
+max_ep_uninsur <- max(NorthCarolina_county$EP_UNINSUR)
+max_ep_uninsur
+```
+
+* `max_ep_uninsur` stores the maximum value in the "EP_UNINSUR" column using the max() function.
+
+If you are wondering which county has the highest `EP_UNINSUR` value: 
+
+```
+max_county <- NorthCarolina_county$COUNTY[which.max(NorthCarolina_county$EP_UNINSUR)]
+```
+
+* `which.max(NorthCarolina_county$EP_UNINSUR)` finds the index of the maximum value in the "EP_UNINSUR" column.
+* NorthCarolina_county$COUNTY extracts the "COUNTY" column from the data frame.
+* [] is used to subset the "COUNTY" column with the index of the maximum value found in step 2, giving you the COUNTY that corresponds to the maximum "EP_UNINSUR" value.
+
+1.6 Histogram 
+
+```
+hist(NorthCarolina_county$EP_UNINSUR)
+```
+You can use the `hist()` function to create a histogram. 
+
+Other options (arguments) you can use to identify labels, color, etc...
+
+```
+hist(NorthCarolina_county$EP_UNINSUR, 
+     main = "Histogram of EP_UNINSUR in North Carolina Counties",
+     xlab = "EP_UNINSUR Value",
+     ylab = "Frequency",
+     col = "lightblue",
+     border = "black"
+)
+```
+
