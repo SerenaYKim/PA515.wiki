@@ -1,4 +1,4 @@
-## Read Data
+## Read data
 
 In this demo, we will use 
 1. CDC/ATSDR's SVI Data: [Raw Data](https://www.atsdr.cdc.gov/placeandhealth/svi/data_documentation_download.html)
@@ -40,7 +40,7 @@ Now we can remove the original dataframe:
 rm(internet_data)
 ```
 
-## Creating a New Variable by Extracting Substrings from Strings
+## Creating a new variable by extracting substrings from strings
 
 To successfully merge the datasets, it's important to ensure that the dataframes have a common variable name. `FIPS`, which stands for Federal Information Processing Standards, is a set of standards developed by the United States federal government for encoding various data elements, including geographic codes, to ensure consistency and accuracy in data processing and exchange. While CDC data has the `FIPS` column, the census data has the Geography column instead. This Geography column's last five characters represent the `FIPS` code, which corresponds to the CDC dataset. Therefore, we will create a new variable named `FIPS` in the US Census Dataset:
 
@@ -50,7 +50,7 @@ nc_internet$FIPS <- substr(nc_internet$Geography,
                              nchar(nc_internet$Geography))
 ```
 
-## Merging Two Datasets
+## Merging two datasets
 
 As they both are county-level datasets in North Carolina, we don't have to worry about choosing the merging methods (e.g., inner, outer, left, right). Simply merge two dataframe by using: 
 
@@ -58,7 +58,7 @@ As they both are county-level datasets in North Carolina, we don't have to worry
 merged_data <- merge(nc_svi, nc_internet, by = "FIPS")
 ```
 
-## Creating a New Column Based on the Values of Other Columns
+## Creating a new column based on the values of other columns
 
 We want to compare the proportion of households with broadband and internet access across the counties. Therefore, let's create two new columns: 
 
@@ -76,7 +76,7 @@ merged_data$ep_internet = merged_data$`Estimate!!Total:!!With an Internet subscr
 merged_data <- merged_data %>% select(-`Geography`, -`Estimate!!Total:!!With an Internet subscription!!Broadband of any type`, -`Estimate!!Total:`, -`Estimate!!Total:!!With an Internet subscription` )
 ```
 
-## Creating a plot: Poverty against Broadband access 
+## Creating a plot: Poverty against broadband access 
 
 ```
 plot(merged_data$EP_POV150, merged_data$ep_broadband,
