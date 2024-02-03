@@ -1,6 +1,6 @@
 ## Read data
 
-In this demo, we will use 
+In this tutorial, we will use 
 1. CDC/ATSDR's SVI Data: [Raw Data](https://www.atsdr.cdc.gov/placeandhealth/svi/data_documentation_download.html)
 2. US Census' "Presence and Types of Internet Subscriptions in Household Data (B28002)": [Raw Data](https://data.census.gov)
 
