@@ -60,14 +60,18 @@ merged_data <- merge(nc_svi, nc_internet, by = "FIPS")
 
 ## Creating a new column based on the values of other columns
 
-We want to compare the proportion of households with broadband and internet access across the counties. Therefore, let's create two new columns: 
+We want to compare the proportion of households with broadband and internet access across the counties. Therefore, let's create two new columns. 
+
+To calculate the % of households with broadband access:
 
 ```
 merged_data$ep_broadband = merged_data$`Estimate!!Total:!!With an Internet subscription!!Broadband of any type` / merged_data$`Estimate!!Total:` * 100
-# broadband access
+```
 
-merged_data$ep_internet = merged_data$`Estimate!!Total:!!With an Internet subscription!!Broadband of any type` / merged_data$`Estimate!!Total:` * 100
-# internet access
+To calculate the % of households with any types of internet access:
+
+```
+merged_data$ep_internet = merged_data$`Estimate!!Total:!!With an Internet subscription` / merged_data$`Estimate!!Total:` * 100
 ```
 
 ## Removing the columns that are not needed 
@@ -76,7 +80,7 @@ merged_data$ep_internet = merged_data$`Estimate!!Total:!!With an Internet subscr
 merged_data <- merged_data %>% select(-`Geography`, -`Estimate!!Total:!!With an Internet subscription!!Broadband of any type`, -`Estimate!!Total:`, -`Estimate!!Total:!!With an Internet subscription` )
 ```
 
-## Creating a plot: Poverty against broadband access 
+## Creating a scatter plot: Poverty against broadband access 
 
 ```
 plot(merged_data$EP_POV150, merged_data$ep_broadband,
