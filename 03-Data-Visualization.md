@@ -129,3 +129,41 @@ ggplot(merged_data, aes(x = EP_POV150, y = ep_broadband)) +
 * se = TRUE: Controls the display of confidence intervals around the fitted line. Setting it to FALSE will suppress the display of confidence intervals.
 
 * color = "red": Specifies the color of the smoothed line to be red.
+
+The output will be something like: 
+
+<p align="center"><img src="https://github.com/SerenaYKim/pa515-2024s/blob/master/img/03/04.png" width="360"></p>
+
+
+** It's your turn. Now create a scatter plot of your choice. ** 
+
+## Pearson's Correlation
+Pearson's correlation coefficient, often denoted as `r`, is a measure of the linear relationship between two continuous variables. It quantifies the strength and direction of the linear association between the variables. To obtain the pearson's correlation: 
+
+```
+correlation_coefficient <- cor(merged_data$ep_broadband, 
+                               merged_data$EP_POV150)
+```
+* The `cor()` function calculates the Pearson correlation coefficient by default. This coefficient measures the strength and direction of the linear relationship between two numeric variables. It ranges from -1 to 1:
+- If the correlation coefficient is close to 1, it indicates a strong positive linear relationship (as one variable increases, the other tends to increase as well).
+- If the correlation coefficient is close to -1, it indicates a strong negative linear relationship (as one variable increases, the other tends to decrease).
+- If the correlation coefficient is close to 0, it indicates little to no linear relationship between the variables.
+
+## Covariance 
+
+```
+Covariance is a measure of the relationship between two random variables. It indicates the extent to which two variables change together. If the covariance is positive, it means that as one variable increases, the other variable tends to increase as well. If the covariance is negative, it means that as one variable increases, the other tends to decrease.
+```
+
+To obtain covariance between the two variables, `ep_broadband` and `EP_POV150`: 
+
+```
+covariance <- cov(merged_data$ep_broadband, 
+                  merged_data$EP_POV150)
+```
+
+Now print it by calling
+
+```
+covariance
+```
