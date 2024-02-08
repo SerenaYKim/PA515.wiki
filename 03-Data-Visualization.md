@@ -1,4 +1,6 @@
-## Open the last week's posit cloud project or download and import the [dataset](https://drive.google.com/file/d/1DrKDRuNjjQXFzzzO2sjTou8kGIl8eGs2/view?usp=sharing) we generated from last week. 
+## Import the dataset 
+
+Open the last week's posit cloud project or download and import the [dataset](https://drive.google.com/file/d/1DrKDRuNjjQXFzzzO2sjTou8kGIl8eGs2/view?usp=sharing) we generated from last week. 
 
 If you wish to download the dataframe you generated as a csv file, 
 
@@ -90,4 +92,40 @@ ggplot(merged_data, aes(x = ep_broadband)) +
        x = "Proportion of Households with Broadband Access (prop_broadband)",
        y = "Frequency")
 ```
-* 1geom_histogram(binwidth = 0.05, fill = "brown", color = "black")1: This line adds a histogram to the ggplot object using the 1geom_histogram()` function. The `binwidth = 0.05` argument specifies the width of the bins in the histogram. The `fill = "brown"` argument sets the fill color of the bars to brown, and the `color = "black"` argument sets the color of the borders of the bars to black.
+* `geom_histogram(binwidth = 0.05, fill = "brown", color = "black")`: This line adds a histogram to the ggplot object using the 1geom_histogram()` function. The `binwidth = 0.05` argument specifies the width of the bins in the histogram. The `fill = "brown"` argument sets the fill color of the bars to brown, and the `color = "black"` argument sets the color of the borders of the bars to black.
+
+**Now, you see the bins of the histogram is too small for the data. What can you do?**
+
+## Scatter Plot and a linear best-fit line 
+
+We already created a scatter plot last week, but let's use `ggplot2` this time for a better graph. 
+
+```
+ggplot(merged_data, aes(x = EP_POV150, y = ep_broadband)) +
+  geom_point() +
+  labs(x = "Population Living Below 150% of the Poverty Line",
+       y = "Households with Broadband")
+```
+
+If you want to replace the colors or the shape of the data points, you can use the arguments in the `geom_point` function: 
+
+```
+ggplot(merged_data, aes(x = EP_POV150, y = ep_broadband)) +
+  geom_point(color = "green", shape = 17) +
+  labs(x = "Population Living Below 150% of the Poverty Line",
+       y = "Households with Broadband")
+```
+If you want to add the linear best-fit line, you can use `geom_smooth` function. Here we are using `linear fit` by specifying the method `lm`: 
+
+```
+ggplot(merged_data, aes(x = EP_POV150, y = ep_broadband)) +
+  geom_point(color = "blue", shape = 10) +
+  geom_smooth(method = "lm", se = FALSE, color = "red") +
+  labs(x = "Population Living Below 150% of the Poverty Line",
+       y = "Households with Broadband")
+```
+* method = "lm": Specifies the method to be used for smoothing. In this case, "lm" indicates linear regression, meaning that a straight line will be fit to the data points.
+
+* se = TRUE: Controls the display of confidence intervals around the fitted line. Setting it to FALSE will suppress the display of confidence intervals.
+
+* color = "red": Specifies the color of the smoothed line to be red.
