@@ -151,9 +151,9 @@ correlation_coefficient <- cor(merged_data$ep_broadband,
 
 ## Covariance 
 
-```
 Covariance is a measure of the relationship between two random variables. It indicates the extent to which two variables change together. If the covariance is positive, it means that as one variable increases, the other variable tends to increase as well. If the covariance is negative, it means that as one variable increases, the other tends to decrease.
-```
+
+<p align="center"><img src="https://github.com/SerenaYKim/pa515-2024s/blob/master/img/03/05.png" width="360"></p>
 
 To obtain covariance between the two variables, `ep_broadband` and `EP_POV150`: 
 
