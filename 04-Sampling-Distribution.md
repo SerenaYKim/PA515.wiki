@@ -51,7 +51,7 @@ ggplot(nc_housing, aes(x = prop_renter)) +
 It is highly skewed as you can see: 
 <p align="center"><img src="https://github.com/SerenaYKim/PA515-2024s/blob/master/img/04/04.png" width="560"></p>
 
-## 6.5 Measuring the skewness of a distribution
+## Measuring the skewness of a distribution
 
 We will measure Pearson skewness to quantify the skewness of the distribution. We can use the `e1071` pacakge. The Pearson skewness formula is: 
 
@@ -76,7 +76,7 @@ population_rent_skewness
 * `type = 1`: The type argument is set to 1, indicating that you want to calculate Pearson's skewness coefficient.
 * `population_rent_skewness`: You can print population_rent_skewness to see the skewness value for the prop_renter variable. 
 
-## 6.6 A sampling distribution of sample means 
+## A sampling distribution of sample means 
 
 A sampling distribution is a theoretical distribution of a sample statistic (such as the mean, median, variance, or any other summary statistic) calculated from infinite samples drawn randomly from the same population. The Central limit theorem (CLT) suggests that as sample size increases, the sampling distribution of sample means becomes increasingly close to a normal distribution. Statisticians often use a rule of thumb that suggests a sample size of at least n ≥ 30 (or n ≥ 50) for the normal approximation to work well. Of course, we can draw the samples infinitely, so we will limit the number of sampling to 1000 times.
 
@@ -122,7 +122,7 @@ ggplot(sample_means_df, aes (x=sample_means_n2)) +
        y = "Frequency")
 ```
 * You're telling `ggplot` to use the values in the `sample_means_n2` column in the `sample_means_df` dataframe for the x-axis.
-<p align="center"><img src="https://github.com/SerenaYKim/PA515/blob/master/img/ch06/05.png" width="560"></p>
+<p align="center"><img src="https://github.com/SerenaYKim/PA515-2024s/blob/master/img/04/05.png" width="560"></p>
 
 Skewness: 
 
@@ -217,7 +217,7 @@ library(e1071)
 sample_n10_skewness <- skewness(sample_means_df$sample_means_n10, type=1)
 ```
 
-### When the sample size is 30 (n=30)
+### 4 When the sample size is 30 (n=30)
 
 ```
 num_sampling <- 1000
@@ -249,7 +249,7 @@ ggplot(sample_means_df, aes (x=sample_means_n30)) +
        y = "Frequency")
 ```
 
-<p align="center"><img src="https://github.com/SerenaYKim/PA515/blob/master/img/ch06/08.png" width="560"></p>
+<p align="center"><img src="https://github.com/SerenaYKim/PA515-2024s/blob/master/img/04/08.png" width="560"></p>
 
 Let's also calculate the Pearson skewness: 
 
