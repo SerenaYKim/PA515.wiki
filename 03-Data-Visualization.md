@@ -167,3 +167,28 @@ Now print it by calling
 ```
 covariance
 ```
+
+## Descriptive Statistics - Reporting the mean and the standard deviation
+
+I want to know the distribution of (1) the rates of households with the broadband access and (2) the percentage of persons below 150% poverty estimate (EP_POV150) in all counties of North Carolina. To achieve this, you can use the psych package:
+
+```
+install.packages("psych")
+library(psych)
+```
+Once it's installed, you can create a descriptive statistics summary table
+
+```
+# Subset the dataframe to select only the columns of interest
+subset_data <- internet_poverty_ruralurban[c("prop_broadband", "EP_POV150")]
+
+# Use the describe() function to create a descriptive statistics summary
+summary_table <- describe(subset_data)
+
+# Print the summary table
+print(summary_table)
+```
+
+You will get the result: 
+<p align="center"><img src="https://github.com/SerenaYKim/pa515-2024s/blob/master/img/03/06.png" width="820"></p>
+
