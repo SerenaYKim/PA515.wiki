@@ -192,3 +192,14 @@ print(summary_table)
 You will get the result: 
 <p align="center"><img src="https://github.com/SerenaYKim/pa515-2024s/blob/master/img/03/06.png" width="820"></p>
 
+* `vars (Variables)`: This column lists the names of the variables (columns) in the dataframe for which summary statistics are calculated.
+* `n (Sample Size)`: This column displays the number of non-missing (non-NA) values in each variable. It represents the sample size for each variable.
+* `mean (Mean)`: This column shows the arithmetic mean (average) of the values in each variable.
+* `sd (Standard Deviation)`: This column displays the standard deviation of the values in each variable. It measures the spread or dispersion of the data.
+* `median (Median)`: This column shows the median (middle) value of the data in each variable. It represents the central tendency of the data.
+* `mad (Median Absolute Deviation)`: This column represents the median absolute deviation, a robust measure of data variability that is less affected by outliers compared to standard deviation.
+* `min (Minimum)`: This column displays the minimum (smallest) value in each variable.
+* `max (Maximum)`: This column shows the maximum (largest) value in each variable.
+* `skewness (Skewness)`: This column provides a measure of the skewness of the data distribution. Positive values indicate right skew (long right tail), while negative values indicate left skew (long left tail).
+* `kurtosis (Kurtosis)`: This column measures the kurtosis of the data distribution, indicating how much the distribution deviates from a normal distribution. High positive values suggest a more peaked distribution, while low values suggest a flatter distribution.
+* `se (Standard Error of the Mean)`: This column displays the standard error of the mean for each variable. It represents the standard deviation of the sample means if random samples were repeatedly taken from the population.
