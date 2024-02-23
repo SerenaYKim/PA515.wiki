@@ -94,3 +94,12 @@ abline(lm_fit, col = "red")
 ```
 
 Now, it's your turn. Create a scatter plot of your choice. 
+
+## Rename a column (field name)
+
+If you want to call `pr_broadband` `proportion_broadband` now, you can use; 
+```
+library(dplyr)
+merged_data<- merged_data %>% rename(proportion_broadband = pr_broadband)
+
+```
