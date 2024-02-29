@@ -25,3 +25,18 @@ Welcome to the pa515 wiki!
 * [Scatter Plot and a linear best-fit line](https://github.com/SerenaYKim/pa515-2024s/wiki/03-Data-Visualization#scatter-plot-and-a-linear-best-fit-line)
 * [Pearson's Correlation](https://github.com/SerenaYKim/pa515-2024s/wiki/03-Data-Visualization#pearsons-correlation)
 * [Covariance](https://github.com/SerenaYKim/pa515-2024s/wiki/03-Data-Visualization#covariance)
+
+**[04 Sampling Distribution](https://github.com/SerenaYKim/pa515-2024s/wiki/04-Sampling-Distribution)**
+* [Import dataset](https://github.com/SerenaYKim/pa515-2024s/wiki/04-Sampling-Distribution#import-dataset)
+* [Calculating the proportion of renters in each block](https://github.com/SerenaYKim/pa515-2024s/wiki/04-Sampling-Distribution#calculating-the-proportion-of-renters-in-each-block)
+* [Replacing missing values to 0](https://github.com/SerenaYKim/pa515-2024s/wiki/04-Sampling-Distribution#replacing-missing-values-to-0)
+* [Population distribution](https://github.com/SerenaYKim/pa515-2024s/wiki/04-Sampling-Distribution#population-distribution)
+* [Measuring the skewness of a distribution](https://github.com/SerenaYKim/pa515-2024s/wiki/04-Sampling-Distribution#measuring-the-skewness-of-a-distribution)
+* [A sampling distribution of sample means](https://github.com/SerenaYKim/pa515-2024s/wiki/04-Sampling-Distribution#a-sampling-distribution-of-sample-means)
+
+**[05 Interval Estimates](https://github.com/SerenaYKim/pa515-2024s/wiki/05-Interval-Estimates)**
+* [Import dataset](https://github.com/SerenaYKim/pa515-2024s/wiki/05-Interval-Estimates#import-dataset)
+* [Arrange the variables in alphabetical order](https://github.com/SerenaYKim/pa515-2024s/wiki/05-Interval-Estimates#arrange-the-variables-in-alphabetical-order)
+* [Subset the dataset](https://github.com/SerenaYKim/pa515-2024s/wiki/05-Interval-Estimates#subset-the-dataset)
+* [Missing Data](https://github.com/SerenaYKim/pa515-2024s/wiki/05-Interval-Estimates#missing-data)
+* [Find the standard error and calculate the margin of error](https://github.com/SerenaYKim/pa515-2024s/wiki/05-Interval-Estimates#find-the-standard-error-and-calculate-the-margin-of-error)
