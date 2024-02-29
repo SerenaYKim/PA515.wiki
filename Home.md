@@ -1,5 +1,7 @@
 Welcome to the pa515 wiki!
 
+<p align="center"><img src="https://github.com/SerenaYKim/PA515/blob/master/img/00.png" width="800"></p>
+
 **[01 The Basics](https://github.com/SerenaYKim/pa515-2024s/wiki/01-The-Basics)**
 * [1.1 What is R?](https://github.com/SerenaYKim/pa515-2024s/wiki/01-The-Basics#11-what-is-r)
 * [1.2 Getting Started with R](https://github.com/SerenaYKim/pa515-2024s/wiki/01-The-Basics#12-getting-started-with-r)
