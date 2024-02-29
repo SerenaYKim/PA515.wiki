@@ -12,21 +12,21 @@ We will use a cloud version of _**R**_ on https://posit.cloud/ during the class.
 
 Sign up for an account at the [RStudio Cloud sign-up page](https://posit.cloud/plans/free): 
 
-<p align="center"><img src="https://github.com/SerenaYKim/PA515/blob/master/img/ch01/1.png" width="560"></p>
+<p align="center"><img src="https://github.com/SerenaYKim/PA515/blob/master/img/01/1.png" width="560"></p>
 
 Click the Sign Up button on the bottom-right to start with the free version. Limitation of free version: You only have up to 25 projects on free account. 
 
-<p align="center"><img src="https://github.com/SerenaYKim/PA515/blob/master/img/ch01/2.png" width="360"></p>
+<p align="center"><img src="https://github.com/SerenaYKim/PA515/blob/master/img/01/2.png" width="360"></p>
 
 Input your email, a password, as well as your first and last name. 
 
 Once you've signed up, open _**R**_ Studio Cloud for the first time and create a new project. 
 
-<p align="center"><img src="https://github.com/SerenaYKim/PA515/blob/master/img/ch01/3.png" width="560"></p>
+<p align="center"><img src="https://github.com/SerenaYKim/PA515/blob/master/img/01/3.png" width="560"></p>
 
 Now you have the _**R**_ cloud Console as below...
 
-<p align="center"><img src="https://github.com/SerenaYKim/PA515/blob/master/img/ch01/4.png" width="640"></p>
+<p align="center"><img src="https://github.com/SerenaYKim/PA515/blob/master/img/01/4.png" width="640"></p>
 
 ## 1.3 Installing and using packages in _**R**_
 
@@ -40,35 +40,35 @@ Packages are the "units" of reproducible _**R**_ code. People in the _**R**_ Com
 install.packages(“tidyverse”)
 ````
 
-<p align="center"><img src="https://github.com/SerenaYKim/PA515/blob/master/img/ch01/5.png" width="640"></p>
+<p align="center"><img src="https://github.com/SerenaYKim/PA515/blob/master/img/01/5.png" width="640"></p>
 
 Once the process is completed, you can load the tidyverse library with the library() function. To load the core tidyverse, type `library(tidyverse)` and press Enter or Return. 
 
-<p align="center"><img src="https://github.com/SerenaYKim/PA515/blob/master/img/ch01/6.png" width="640"></p>
+<p align="center"><img src="https://github.com/SerenaYKim/PA515/blob/master/img/01/6.png" width="640"></p>
 
 ## 1.4 Importing Dataset to _**R**_
 
 We will import (read) a dataset from CDC's Social Vulnerability Index (SVI) to our R system. 
 
-<p align="center"><img src="https://github.com/SerenaYKim/PA515/blob/master/img/ch01/7.png" width="640"></p>
+<p align="center"><img src="https://github.com/SerenaYKim/PA515/blob/master/img/01/7.png" width="640"></p>
 
 You can download the dataset on [this page](https://www.atsdr.cdc.gov/placeandhealth/svi/data_documentation_download.html). 
 
 Select Year == 2020, Geography == North Carolina, Geography Type == Counties, and File Type == CSV File (table data). 
 
-<p align="center"><img src="https://github.com/SerenaYKim/PA515/blob/master/img/ch01/07.png" width="640"></p>
+<p align="center"><img src="https://github.com/SerenaYKim/PA515/blob/master/img/01/07.png" width="640"></p>
 
 Select "Chose File" and click "Ok". 
 
-<p align="center"><img src="https://github.com/SerenaYKim/PA515/blob/master/img/ch01/09.png" width="640"></p>
+<p align="center"><img src="https://github.com/SerenaYKim/PA515/blob/master/img/01/09.png" width="640"></p>
 
 And select "Import" 
 
-<p align="center"><img src="https://github.com/SerenaYKim/PA515/blob/master/img/ch01/10.png" width="640"></p>
+<p align="center"><img src="https://github.com/SerenaYKim/PA515/blob/master/img/01/10.png" width="640"></p>
 
 And you should see a screen with all variables, observations, and values of the data. 
 
-<p align="center"><img src="https://github.com/SerenaYKim/PA515/blob/master/img/ch01/11.png" width="640"></p>
+<p align="center"><img src="https://github.com/SerenaYKim/PA515/blob/master/img/01/11.png" width="640"></p>
 
 ## 1.5 The proportion of people who don't have health insurance 
 
