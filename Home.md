@@ -42,3 +42,24 @@ Welcome to the pa515 wiki!
 * [Subset the dataset](https://github.com/SerenaYKim/pa515-2024s/wiki/05-Interval-Estimates#subset-the-dataset)
 * [Missing Data](https://github.com/SerenaYKim/pa515-2024s/wiki/05-Interval-Estimates#missing-data)
 * [Find the standard error and calculate the margin of error](https://github.com/SerenaYKim/pa515-2024s/wiki/05-Interval-Estimates#find-the-standard-error-and-calculate-the-margin-of-error)
+
+**[06 T‐Test](https://github.com/SerenaYKim/pa515-2024s/wiki/06-T%E2%80%90Test)**
+
+* [Download and Import the Dataset](https://github.com/SerenaYKim/pa515-2024s/wiki/06-T%E2%80%90Test#download-and-import-the-dataset)
+* [Arrange the variables in the alphabetical order](https://github.com/SerenaYKim/pa515-2024s/wiki/06-T%E2%80%90Test#arrange-the-variables-in-the-alphabetical-order)
+* [Descriptive Statistics Table](https://github.com/SerenaYKim/pa515-2024s/wiki/06-T%E2%80%90Test#descriptive-statistics-table)
+* [One sample t-test](https://github.com/SerenaYKim/pa515-2024s/wiki/06-T%E2%80%90Test#one-sample-t-test)
+
+[Positive one tail one-sample t-test](https://github.com/SerenaYKim/pa515-2024s/wiki/06-T%E2%80%90Test#positive-one-tail-one-sample-t-test)
+
+[Negative one tail one-sample t-test](https://github.com/SerenaYKim/pa515-2024s/wiki/06-T%E2%80%90Test#negative-one-tail-one-sample-t-test)
+
+[Two-tailed one-sample t-test](https://github.com/SerenaYKim/pa515-2024s/wiki/06-T%E2%80%90Test#two-tailed-one-sample-t-test)
+
+* [Two sample t-test](https://github.com/SerenaYKim/pa515-2024s/wiki/06-T%E2%80%90Test#two-sample-t-test)
+
+[Positive one tail two-sample t-test](https://github.com/SerenaYKim/pa515-2024s/wiki/06-T%E2%80%90Test#positive-one-tail-two-sample-t-test)
+
+[Negative one tail two-sample t-test](https://github.com/SerenaYKim/pa515-2024s/wiki/06-T%E2%80%90Test#negative-one-tail-two-sample-t-test)
+
+[Two-tailed two-sample t-test](https://github.com/SerenaYKim/pa515-2024s/wiki/06-T%E2%80%90Test#two-tailed-two-sample-t-test)
