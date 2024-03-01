@@ -49,17 +49,15 @@ Welcome to the pa515 wiki!
 * [Arrange the variables in the alphabetical order](https://github.com/SerenaYKim/pa515-2024s/wiki/06-T%E2%80%90Test#arrange-the-variables-in-the-alphabetical-order)
 * [Descriptive Statistics Table](https://github.com/SerenaYKim/pa515-2024s/wiki/06-T%E2%80%90Test#descriptive-statistics-table)
 * [One sample t-test](https://github.com/SerenaYKim/pa515-2024s/wiki/06-T%E2%80%90Test#one-sample-t-test)
-
-> [Positive one tail one-sample t-test](https://github.com/SerenaYKim/pa515-2024s/wiki/06-T%E2%80%90Test#positive-one-tail-one-sample-t-test)
-
-> [Negative one tail one-sample t-test](https://github.com/SerenaYKim/pa515-2024s/wiki/06-T%E2%80%90Test#negative-one-tail-one-sample-t-test)
-
-> [Two-tailed one-sample t-test](https://github.com/SerenaYKim/pa515-2024s/wiki/06-T%E2%80%90Test#two-tailed-one-sample-t-test)
+> * [Positive one tail one-sample t-test](https://github.com/SerenaYKim/pa515-2024s/wiki/06-T%E2%80%90Test#positive-one-tail-one-sample-t-test)
+> * [Negative one tail one-sample t-test](https://github.com/SerenaYKim/pa515-2024s/wiki/06-T%E2%80%90Test#negative-one-tail-one-sample-t-test)
+> * [Two-tailed one-sample t-test](https://github.com/SerenaYKim/pa515-2024s/wiki/06-T%E2%80%90Test#two-tailed-one-sample-t-test)
 
 * [Two sample t-test](https://github.com/SerenaYKim/pa515-2024s/wiki/06-T%E2%80%90Test#two-sample-t-test)
 
-> [Positive one tail two-sample t-test](https://github.com/SerenaYKim/pa515-2024s/wiki/06-T%E2%80%90Test#positive-one-tail-two-sample-t-test)
+> * [Positive one tail two-sample t-test](https://github.com/SerenaYKim/pa515-2024s/wiki/06-T%E2%80%90Test#positive-one-tail-two-sample-t-test)
+> * [Negative one tail two-sample t-test](https://github.com/SerenaYKim/pa515-2024s/wiki/06-T%E2%80%90Test#negative-one-tail-two-sample-t-test)
+> * [Two-tailed two-sample t-test](https://github.com/SerenaYKim/pa515-2024s/wiki/06-T%E2%80%90Test#two-tailed-two-sample-t-test)
 
-> [Negative one tail two-sample t-test](https://github.com/SerenaYKim/pa515-2024s/wiki/06-T%E2%80%90Test#negative-one-tail-two-sample-t-test)
 
-> [Two-tailed two-sample t-test](https://github.com/SerenaYKim/pa515-2024s/wiki/06-T%E2%80%90Test#two-tailed-two-sample-t-test)
+**[07 Chi-Square Test](https://github.com/SerenaYKim/pa515-2024s/wiki/06-chi%E2%80%90square-test)**
