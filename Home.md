@@ -60,4 +60,4 @@ Welcome to the pa515 wiki!
 > * [Two-tailed two-sample t-test](https://github.com/SerenaYKim/pa515-2024s/wiki/06-T%E2%80%90Test#two-tailed-two-sample-t-test)
 
 
-**[07 Chi-Square Test](https://github.com/SerenaYKim/pa515-2024s/wiki/06-chi%E2%80%90square-test)**
+**[07 Chi‐Square Test](https://github.com/SerenaYKim/pa515-2024s/wiki/07-Chi%E2%80%90Square-Test)**
