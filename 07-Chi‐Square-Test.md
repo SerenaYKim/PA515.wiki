@@ -140,3 +140,5 @@ This `residuals` function returns the Pearson residuals, which are a measure of 
 For example, 
 * The residual of 9.6480567 for "A Great Deal" and "Democrats" suggests that there are significantly more observations than expected in that category.
 * The residual of -2.7550663 for "A Great Deal" and "Independent" suggests that there are fewer observations than expected in that category.
+
+## Your turn - Examine a statistical independence between 
