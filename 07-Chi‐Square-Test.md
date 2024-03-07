@@ -94,6 +94,16 @@ chi_subset <- chi_subset %>%
                                   ifelse(polviews %in% 5:7, "Republican", NA))))
 ```
 
+## Level of Confidence - From Numeric Values to Characters 
+
+```
+GSS2021 <- GSS2021 %>% mutate(consci = case_when(
+consci == 1 ~ "A great deal",
+consci == 2 ~ "Somewhat",
+consci == 3 ~ "Hardly any"
+))
+```
+
 ## Perform a chi-square test and create the contingency tables
 
 I want to test whether individuals' political party affiliation is associated with their confidence in the scientific community. 
