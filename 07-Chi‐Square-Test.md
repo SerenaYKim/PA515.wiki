@@ -151,4 +151,27 @@ For example,
 * The residual of 9.6480567 for "A Great Deal" and "Democrats" suggests that there are significantly more observations than expected in that category.
 * The residual of -2.7550663 for "A Great Deal" and "Independent" suggests that there are fewer observations than expected in that category.
 
-## Your turn - Examine a statistical independence between 
+
+## Visualizing the residuals
+
+```
+residuals_matrix <- as.matrix(residuals(chi_result))
+rownames(residuals_matrix) <- c("A great deal", "Somewhat", "Hardly any")  
+colnames(residuals_matrix) <- c("Democrats", "Independent", "Republican")
+```
+We created a matrix, `residuals_matrix` from the residuals above and now we are ready to create a heatmap:
+
+```
+heatmap(residuals_matrix,
+Rowv = NA, Colv = NA,  # No clustering
+col = cm.colors(256),  # Color scheme
+scale = "none",        # No scaling
+margins = c(10, 10),    # Increase margins
+xlab = "Political Views",
+ylab = "Consciousness",
+cexRow = 0.9,          # Adjust row label font size
+cexCol = 0.9)          # Adjust column label font size
+```
+
+
+## Your turn - Examine a statistical independence between `abany` and `polview`
