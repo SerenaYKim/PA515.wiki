@@ -60,4 +60,14 @@ Welcome to the pa515 wiki!
 > * [Two-tailed two-sample t-test](https://github.com/SerenaYKim/pa515-2024s/wiki/06-T%E2%80%90Test#two-tailed-two-sample-t-test)
 
 
-**[07 Chi‐Square Test](https://github.com/SerenaYKim/pa515-2024s/wiki/07-Chi%E2%80%90Square-Test)**
+** [07 Chi‐Square Test](https://github.com/SerenaYKim/pa515-2024s/wiki/07-Chi%E2%80%90Square-Test)**
+
+**[08 ANOVA](https://github.com/SerenaYKim/pa515-2024s/wiki/08-ANOVA)**
+
+* [Download and Import the Dataset](https://github.com/SerenaYKim/pa515-2024s/wiki/08-ANOVA#download-and-import-the-dataset)
+* [Arrange the variables in the alphabetical order](https://github.com/SerenaYKim/pa515-2024s/wiki/08-ANOVA#arrange-the-variables-in-the-alphabetical-order)
+* [Creating race6, a categorical variable](https://github.com/SerenaYKim/pa515-2024s/wiki/08-ANOVA#creating-race6-a-categorical-variable)
+* [Visualizing the average years of education across racial/ethnic groups](https://github.com/SerenaYKim/pa515-2024s/wiki/08-ANOVA#visualizing-the-average-years-of-education-across-racialethnic-groups)
+* [Conducting ANOVA](https://github.com/SerenaYKim/pa515-2024s/wiki/08-ANOVA#conducting-anova)
+* [Post-Hoc Test: Pairwise Comparisons With Bonferroni Correction](https://github.com/SerenaYKim/pa515-2024s/wiki/08-ANOVA#post-hoc-test-pairwise-comparisons-with-bonferroni-correction)
+* [Post-Hoc Test: Tukey-Kramer post hoc test](https://github.com/SerenaYKim/pa515-2024s/wiki/08-ANOVA#post-hoc-test-tukey-kramer-post-hoc-test)
