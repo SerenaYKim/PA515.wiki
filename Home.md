@@ -62,7 +62,7 @@ Welcome to the pa515 wiki!
 
 **[07 Chi‐Square Test](https://github.com/SerenaYKim/pa515-2024s/wiki/07-Chi%E2%80%90Square-Test)**
 
-*[Import dataset](https://github.com/SerenaYKim/pa515-2024s/wiki/07-Chi%E2%80%90Square-Test#import-dataset)
+* [Import dataset](https://github.com/SerenaYKim/pa515-2024s/wiki/07-Chi%E2%80%90Square-Test#import-dataset)
 * [Frequency of each value of a variable](https://github.com/SerenaYKim/pa515-2024s/wiki/07-Chi%E2%80%90Square-Test#frequency-of-each-value-of-a-variable)
 * [Convert the labels of variables](https://github.com/SerenaYKim/pa515-2024s/wiki/07-Chi%E2%80%90Square-Test#convert-the-labels-of-variables)
 * [Subset the dataset for the chi-square test](https://github.com/SerenaYKim/pa515-2024s/wiki/07-Chi%E2%80%90Square-Test#subset-the-dataset-for-the-chi-square-test)
