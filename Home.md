@@ -60,7 +60,18 @@ Welcome to the pa515 wiki!
 > * [Two-tailed two-sample t-test](https://github.com/SerenaYKim/pa515-2024s/wiki/06-T%E2%80%90Test#two-tailed-two-sample-t-test)
 
 
-** [07 Chi‐Square Test](https://github.com/SerenaYKim/pa515-2024s/wiki/07-Chi%E2%80%90Square-Test)**
+**[07 Chi‐Square Test](https://github.com/SerenaYKim/pa515-2024s/wiki/07-Chi%E2%80%90Square-Test)**
+
+*[Import dataset](https://github.com/SerenaYKim/pa515-2024s/wiki/07-Chi%E2%80%90Square-Test#import-dataset)
+* [Frequency of each value of a variable](https://github.com/SerenaYKim/pa515-2024s/wiki/07-Chi%E2%80%90Square-Test#frequency-of-each-value-of-a-variable)
+* [Convert the labels of variables](https://github.com/SerenaYKim/pa515-2024s/wiki/07-Chi%E2%80%90Square-Test#convert-the-labels-of-variables)
+* [Subset the dataset for the chi-square test](https://github.com/SerenaYKim/pa515-2024s/wiki/07-Chi%E2%80%90Square-Test#subset-the-dataset-for-the-chi-square-test)
+* [Create a categorical variable based on a numeric variable](https://github.com/SerenaYKim/pa515-2024s/wiki/07-Chi%E2%80%90Square-Test#create-a-categorical-variable-based-on-a-numeric-variable)
+* [Level of Confidence - From Numeric Values to Characters](https://github.com/SerenaYKim/pa515-2024s/wiki/07-Chi%E2%80%90Square-Test#level-of-confidence---from-numeric-values-to-characters)
+* [Perform a chi-square test and create the contingency tables](https://github.com/SerenaYKim/pa515-2024s/wiki/07-Chi%E2%80%90Square-Test#perform-a-chi-square-test-and-create-the-contingency-tables)
+* [Explain the residuals](https://github.com/SerenaYKim/pa515-2024s/wiki/07-Chi%E2%80%90Square-Test#explain-the-residuals)
+* [Visualizing the residuals](https://github.com/SerenaYKim/pa515-2024s/wiki/07-Chi%E2%80%90Square-Test#visualizing-the-residuals)
+* [Your turn - Examine a statistical independence between abany and polview](https://github.com/SerenaYKim/pa515-2024s/wiki/07-Chi%E2%80%90Square-Test#your-turn---examine-a-statistical-independence-between-abany-and-polview)
 
 **[08 ANOVA](https://github.com/SerenaYKim/pa515-2024s/wiki/08-ANOVA)**
 
