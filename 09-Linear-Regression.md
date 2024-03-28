@@ -84,7 +84,7 @@ ggtitle("Scatter Plot of % Democrats vs. Solar Sentiment with linear Fit Line")
 model <- lm(SolarSentiment ~ `% Dem. Votes`, data = data)
 ```
 
-## 11.4 Multiple Linear Regression 
+## Multiple Linear Regression 
 
 ```
 model <- lm(`SolarSentiment` ~ `% Dem. Votes` + `MHIncome_ln` + `Population (ln)` + `% Industry: Transp/Utilities` + `% Bachelor or Higher` + `% African American` + `% White` + `% Latinx/Hispanic` + `% AAPI` + `% Other Race` + `US Region: South`, data = data)
