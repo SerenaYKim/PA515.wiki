@@ -174,4 +174,8 @@ cexCol = 0.9)          # Adjust column label font size
 ```
 
 
+
+![](https://97dba27f0ba94b45914236db749f0c18.app.posit.cloud/graphics/f3bf777e-149f-4de8-8b8b-17de19a352ee.png)
+
+
 ## Your turn - Examine a statistical independence between `abany` and `polview`
